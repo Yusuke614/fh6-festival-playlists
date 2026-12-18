@@ -9,9 +9,9 @@ Interactive, responsive dashboards and reference guides for weekly *Forza Horizo
 ## Current Active Season
 
 * **Series:** Series 08 — *Horizon Holidays*
-* **Season:** Week 2 — Autumn (Storm Season)
-* **Active Window:** December 10 – December 17, 2026
-* **Season Rewards:** 2011 Ford F-150 SVT Raptor (15 Pts) • 2017 Mercedes-AMG GT R (30 Pts)
+* **Season:** Week 3 — Winter (Dry Season)
+* **Active Window:** December 17 – December 24, 2026
+* **Season Rewards:** 2025 Toyota 4Runner TRD Pro (15 Pts) • 1982 Lancia 037 Stradale (30 Pts)
 * **Series Rewards:** 1993 Mazda TRMNL Racing RX-7 (60 Pts) • 1993 Porsche 911 Turbo S Leichtbau (120 Pts)
 
 ---
@@ -32,8 +32,8 @@ Interactive, responsive dashboards and reference guides for weekly *Forza Horizo
 fh6-festival-playlists/
 ├── README.md # Project documentation
 ├── index.html # Currently active seasonal dashboard
-├── FH6_Series08_Week2_Autumn_Dashboard_Main_v1.html # Season archive copy (Revision v1)
-└── FH6_Series08_Week2_Autumn_Dashboard_Main_v1.txt # Plain-text companion guide (Revision v1)
+├── FH6_Series08_Week3_Winter_Dashboard_Main_v1.html # Season archive copy (Revision v1)
+└── FH6_Series08_Week3_Winter_Dashboard_Main_v1.txt # Plain-text companion guide (Revision v1)
 ```
 
 ---
@@ -45,7 +45,7 @@ Tuning configurations and share codes are compiled from respected community crea
 * **awesomebeau** (Hiatus / Stepped Down)
 * **BigHeadDjango** (Active • 16 Tunes, PR Stunts & Blueprints)
 * **PaperHeartZero** (On Break • Personal Issues)
-* **ollumi & Collaborators** (Active • 47 Competitive Tunes including LetzeLU, Wilfredo OvO, MSR Sam, Fenrir3268, and others)
+* **ollumi & Collaborators** (Active • 22+ Competitive Tunes including VSM Seated, KIT Silter, Zookiiwi, Grandma Driving, MarkCask4773, and others)
 
 Playlist objectives and event schedules are sourced from official *Forza Horizon 6* festival updates.
 
