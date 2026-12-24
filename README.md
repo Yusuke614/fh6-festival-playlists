@@ -9,9 +9,9 @@ Interactive, responsive dashboards and reference guides for weekly *Forza Horizo
 ## Current Active Season
 
 * **Series:** Series 08 — *Horizon Holidays*
-* **Season:** Week 3 — Winter (Dry Season)
-* **Active Window:** December 17 – December 24, 2026
-* **Season Rewards:** 2025 Toyota 4Runner TRD Pro (15 Pts) • 1982 Lancia 037 Stradale (30 Pts)
+* **Season:** Week 4 — Spring (Hot Season)
+* **Active Window:** December 24 – December 31, 2026
+* **Season Rewards:** 1989 Porsche #65 Rothsport Racing 911 'Desert Flyer' (15 Pts) • 1988 Lamborghini Countach LP5000 QV (30 Pts)
 * **Series Rewards:** 1993 Mazda TRMNL Racing RX-7 (60 Pts) • 1993 Porsche 911 Turbo S Leichtbau (120 Pts)
 
 ---
@@ -32,8 +32,8 @@ Interactive, responsive dashboards and reference guides for weekly *Forza Horizo
 fh6-festival-playlists/
 ├── README.md # Project documentation
 ├── index.html # Currently active seasonal dashboard
-├── FH6_Series08_Week3_Winter_Dashboard_Main_v1.html # Season archive copy (Revision v1)
-└── FH6_Series08_Week3_Winter_Dashboard_Main_v1.txt # Plain-text companion guide (Revision v1)
+├── FH6_Series08_Week4_Spring_Dashboard_Main_v2.html # Season archive copy (Revision v2)
+└── FH6_Series08_Week4_Spring_Dashboard_Main_v2.txt # Plain-text companion guide (Revision v2)
 ```
 
 ---
@@ -43,9 +43,9 @@ fh6-festival-playlists/
 Tuning configurations and share codes are compiled from respected community creators across Reddit [r/ForzaHorizon](https://www.reddit.com/r/ForzaHorizon/), [r/ForzaHorizon6](https://www.reddit.com/r/ForzaHorizon6/), and [r/forza](https://www.reddit.com/r/forza/):
 
 * **awesomebeau** (Hiatus / Stepped Down)
-* **BigHeadDjango** (Active • 16 Tunes, PR Stunts & Blueprints)
+* **BigHeadDjango** (Active • 17 Tunes, PR Stunts & Blueprints)
 * **PaperHeartZero** (On Break • Personal Issues)
-* **ollumi & Collaborators** (Active • 22+ Competitive Tunes including VSM Seated, KIT Silter, Zookiiwi, Grandma Driving, MarkCask4773, and others)
+* **ollumi & Collaborators** (Active • 20+ Competitive Tunes including K1Z Bard, Grandma Driving, SlowBakedPanda, LetzeLU, MarkCask4773, and others)
 
 Playlist objectives and event schedules are sourced from official *Forza Horizon 6* festival updates.
 
